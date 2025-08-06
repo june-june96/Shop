@@ -1,0 +1,21 @@
+.App {
+  text-align: center;
+}
+
+.App .bestbox{
+  border: 1px solid #ccc;
+}
+
+.App .thumbnail{
+  text-decoration: none;
+  color: black;
+}
+
+.App .desc{
+  font-size: 14px;
+}
+
+.App .price{
+  color: blue;
+  text-align: center;
+}
